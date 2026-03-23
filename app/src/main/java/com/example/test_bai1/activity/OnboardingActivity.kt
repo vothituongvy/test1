@@ -10,7 +10,6 @@ import com.example.test_bai1.fragment.NativeFullFragment
 import com.example.test_bai1.fragment.OnboardingFragment
 import com.google.android.gms.ads.AdLoader
 import com.google.android.gms.ads.AdRequest
-import com.google.android.gms.ads.MobileAds
 import com.google.android.gms.ads.nativead.NativeAd
 
 class OnboardingActivity : AppCompatActivity() {

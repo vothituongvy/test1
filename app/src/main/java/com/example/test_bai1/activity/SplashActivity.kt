@@ -3,7 +3,6 @@ package com.example.test_bai1.activity
 import android.content.Intent
 import android.os.Bundle
 import android.os.CountDownTimer
-import android.util.Log
 import androidx.appcompat.app.AppCompatActivity
 import com.example.test_bai1.ads.BaseAds
 import com.example.test_bai1.databinding.ActivitySplashBinding
