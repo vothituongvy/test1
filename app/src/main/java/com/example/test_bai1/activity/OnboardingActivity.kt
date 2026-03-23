@@ -26,8 +26,6 @@ class OnboardingActivity : AppCompatActivity() {
 
         super.onCreate(savedInstanceState)
 
-        MobileAds.initialize(this) {}
-
         binding = ActivityOnboardingBinding.inflate(layoutInflater)
         setContentView(binding.root)
 

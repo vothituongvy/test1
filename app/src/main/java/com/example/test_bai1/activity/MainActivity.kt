@@ -31,15 +31,11 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        MobileAds.initialize(this)
-
-        // Ẩn nút dấu tích cho tới khi người dùng chọn ngôn ngữ
         binding.imgDone.visibility = View.GONE
 
 
         loadNativeAd()
 
-        // Tạo danh sách ngôn ngữ
         setupRecyclerView()
 
         binding.imgDone.setOnClickListener {

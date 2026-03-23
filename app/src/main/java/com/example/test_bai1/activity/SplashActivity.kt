@@ -5,6 +5,7 @@ import android.os.Bundle
 import android.os.CountDownTimer
 import android.util.Log
 import androidx.appcompat.app.AppCompatActivity
+import com.example.test_bai1.ads.BaseAds
 import com.example.test_bai1.databinding.ActivitySplashBinding
 import com.google.android.gms.ads.*
 import com.google.android.gms.ads.interstitial.InterstitialAd
@@ -19,8 +20,6 @@ class SplashActivity : AppCompatActivity() {
     private val isMobileAdsInitializeCalled = AtomicBoolean(false)
 
 
-
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivitySplashBinding.inflate(layoutInflater)
@@ -32,11 +31,9 @@ class SplashActivity : AppCompatActivity() {
 
     private fun initializeMobileAdsSdk() {
         if (isMobileAdsInitializeCalled.getAndSet(true)) return
-
-
-
-        MobileAds.initialize(this)
-        loadAd()
+        BaseAds.init(this) {
+            loadAd()
+        }
     }
 
     private fun loadAd() {
